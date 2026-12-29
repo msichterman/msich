@@ -2,15 +2,16 @@ import clsx from "clsx";
 import { HIRING_URL } from "@/data/profile";
 
 /**
- * "Clipped from the newspaper" hiring ad. The floating variant sits in the
- * left gutter on wide screens; the inline variant covers narrower screens.
+ * "Clipped from the newspaper" hiring ad, always on the left. The floating
+ * variant is pinned in the left gutter on wide screens; the hero variant sits
+ * beside the home intro on laptop widths, where the gutter is too narrow.
  * Paper stays light in both themes so it reads as a real clipping.
  */
 export default function HiringAd({
   variant,
   className,
 }: {
-  variant: "floating" | "inline";
+  variant: "floating" | "hero";
   className?: string;
 }) {
   return (
@@ -19,7 +20,8 @@ export default function HiringAd({
       className={clsx(
         variant === "floating" &&
           "fixed top-1/2 left-6 z-30 hidden -translate-y-1/2 min-[1520px]:block",
-        variant === "inline" && "flex justify-center min-[1520px]:hidden",
+        variant === "hero" &&
+          "absolute top-10 left-0 z-10 hidden xl:block min-[1520px]:hidden",
         className,
       )}
     >
