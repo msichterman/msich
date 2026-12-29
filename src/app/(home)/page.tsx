@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/Container";
 import image1 from "@/images/photos/image-1.jpg";
@@ -10,6 +9,7 @@ import image5 from "@/images/photos/image-5.jpg";
 import image6 from "@/images/photos/image-6.jpg";
 import { ElementType } from "react";
 import ExternalLink from "@/components/ExternalLink";
+import HiringAd from "@/components/HiringAd";
 import Newsletter from "@/components/Newsletter";
 import Resume from "@/components/Resume";
 import ProjectList from "@/components/ProjectList";
@@ -110,12 +110,6 @@ export default function Home() {
             , {JURGY_TAGLINE}, with Baltimore Ravens center Cam Jurgens. A few
             more projects sit below.
           </p>
-          <p className="mt-4 text-xs text-balance text-neutral-800 dark:text-neutral-200 sm:text-sm">
-            Hiring engineers for Yext Advertising.{" "}
-            <Link href="/contact" className={linkClass}>
-              Let&apos;s talk
-            </Link>
-          </p>
           <div className="mt-6 flex gap-6">
             <SocialLink
               href={SOCIAL.x}
@@ -149,6 +143,7 @@ export default function Home() {
           >
             &Dagger; what the heck is a hogmollie?
           </ExternalLink>
+          <HiringAd variant="inline" className="mt-12" />
         </div>
       </Container>
       <Photos />
