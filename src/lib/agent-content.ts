@@ -196,6 +196,8 @@ function homeMarkdown(): string {
 
 I'm a Senior Software Engineer at [Yext](${YEXT_URL}), leading engineering for Advertising. I was CTO of [Flamel.ai](${FLAMEL_URL}) (acquired by Yext in November 2026). I co-founded [Jurgy](${JURGY_URL}), ${JURGY_TAGLINE}, with Baltimore Ravens center Cam Jurgens. A few more projects sit below.
 
+Based in Cincinnati, OH. Hiring engineers for Yext Advertising: [get in touch](${SITE_URL}/contact).
+
 [What the heck is a hogmollie?](${HOGMOLLIE_URL})
 
 ## Contact

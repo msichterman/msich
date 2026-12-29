@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/Container";
 import image1 from "@/images/photos/image-1.jpg";
@@ -12,7 +13,14 @@ import ExternalLink from "@/components/ExternalLink";
 import Newsletter from "@/components/Newsletter";
 import Resume from "@/components/Resume";
 import ProjectList from "@/components/ProjectList";
-import { Github, Instagram, Linkedin, Mail, Twitter } from "lucide-react";
+import {
+  Github,
+  Instagram,
+  Linkedin,
+  Mail,
+  MapPin,
+  Twitter,
+} from "lucide-react";
 import {
   FLAMEL_URL,
   HOGMOLLIE_URL,
@@ -97,6 +105,19 @@ export default function Home() {
             </ExternalLink>
             , {JURGY_TAGLINE}, with Baltimore Ravens center Cam Jurgens. A few
             more projects sit below.
+          </p>
+          <p className="mt-4 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-xs text-neutral-800 dark:text-neutral-200 sm:text-sm">
+            <span className="inline-flex items-center gap-1">
+              <MapPin aria-hidden="true" className="h-4 w-4" />
+              Cincinnati, OH
+            </span>
+            <span aria-hidden="true">·</span>
+            <span>
+              Hiring engineers for Yext Advertising.{" "}
+              <Link href="/contact" className={linkClass}>
+                Let&apos;s talk
+              </Link>
+            </span>
           </p>
           <div className="mt-6 flex gap-6">
             <SocialLink
