@@ -85,6 +85,7 @@ export default function Home() {
   return (
     <>
       <Container className="mt-9 sm:mt-12">
+        <HiringAd variant="hero" />
         <div className="mx-auto flex max-w-2xl flex-col items-center text-center">
           <p className="mb-5 inline-flex items-center gap-1.5 rounded-full border border-neutral-200 px-3 py-1 text-xs font-medium tracking-wide text-neutral-600 dark:border-neutral-700/60 dark:text-neutral-300">
             <MapPin aria-hidden="true" className="h-3.5 w-3.5" />
@@ -143,7 +144,6 @@ export default function Home() {
           >
             &Dagger; what the heck is a hogmollie?
           </ExternalLink>
-          <HiringAd variant="inline" className="mt-12" />
         </div>
       </Container>
       <Photos />
