@@ -1,12 +1,10 @@
 // src/server/router/context.ts
-import { prisma } from "../db/client";
-
 /** Use this helper for:
  * - testing, so we dont have to mock Next.js' req/res
  * - trpc's `createSSGHelpers` where we don't have req/res
  **/
 export const createContextInner = async () => {
-  return { prisma };
+  return {};
 };
 
 /**

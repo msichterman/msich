@@ -6,7 +6,7 @@ Personal site for Matt Sichterman. Future agents should change content here and 
 
 - [vinext](https://github.com/cloudflare/vinext) **1.4.0** (Vite-based Next.js App Router) on Vite 8
 - React 19.3, TypeScript, Tailwind CSS 4
-- tRPC + Prisma (MySQL) for the contact form and newsletter
+- tRPC for the contact form (Gmail SMTP) and newsletter (MailerLite)
 - Fumadocs MDX for the blog and notes
 - Deployed on **Vercel**, not Cloudflare Workers
 
@@ -24,9 +24,7 @@ npm run start    # production server from dist/
 npm run lint
 ```
 
-`pnpm-lock.yaml` is also committed. Use one package manager per install; do not mix lockfile updates.
-
-Set `SKIP_ENV_VALIDATION=true` to boot without real secrets. Pages render without the database. The contact form and newsletter need the real keys.
+Set `SKIP_ENV_VALIDATION=true` to boot without real secrets. The contact form and newsletter need the real keys.
 
 ## Environment variables
 
@@ -34,7 +32,6 @@ Names only. Values live in the Vercel project, not in git.
 
 | Name | Required | Used for |
 |---|---|---|
-| `DATABASE_URL` | Yes | MySQL / Prisma |
 | `NODE_ENV` | Yes | `development`, `test`, or `production` |
 | `MAILERLITE_API_KEY` | Yes | Newsletter subscribe + subscriber count |
 | `GMAIL_APP_PASSWORD` | No | Contact form email (nodemailer) |

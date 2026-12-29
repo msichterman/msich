@@ -15,17 +15,14 @@ My personal site includes information about me, my work experience, resume, uses
 Over the years, my personal site has been a light-hearted way to try out new technologies and techniques that I end up bringing into my other projects. I love the ability to express myself however I wish, without the content limitations that social media sites and other mediums instill.
 
 ## Technologies
-* [T3 Stack](https://create.t3.gg/)
-  * Next.js
-    * [Vercel OG Image Generation](https://vercel.com/docs/concepts/functions/edge-functions/og-image-generation)
-  * TypeScript
-  * [tRPC](https://trpc.io/) – Typesafe API
-  * [Prisma](https://www.prisma.io/client) – Typesafe ORM
-  * [TailwindCSS](https://tailwindcss.com/) – CSS Framework
-    * [TailwindUI](https://tailwindui.com/) – Tailwind Components / Templates
-* [Planetscale](https://planetscale.com/) – MySQL Database
+* [vinext](https://github.com/cloudflare/vinext) – Next.js App Router on [Vite 8](https://vite.dev/)
+  * React 19 and TypeScript
+  * [Vercel OG Image Generation](https://vercel.com/docs/og-image-generation)
+* [tRPC](https://trpc.io/) – Typesafe API for the contact form and newsletter
+* [Tailwind CSS 4](https://tailwindcss.com/) – CSS Framework
+  * [TailwindUI](https://tailwindui.com/) – Tailwind Components / Templates
+* [Fumadocs MDX](https://fumadocs.dev/) – Blog and notes
 * [Vercel](https://vercel.com/) – Deployment Platform
-* [Contentlayer](https://www.contentlayer.dev/) – Typesafe Markdown
 * [Lucide](https://lucide.dev/) – Icons
 
 ## Get In Touch
