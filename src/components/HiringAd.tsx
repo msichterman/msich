@@ -21,7 +21,7 @@ export default function HiringAd({
         variant === "floating" &&
           "fixed top-1/2 left-6 z-30 hidden -translate-y-1/2 min-[1520px]:block",
         variant === "hero" &&
-          "absolute top-10 left-0 z-10 hidden xl:block min-[1520px]:hidden",
+          "absolute top-10 left-0 z-10 hidden xl:max-[1520px]:block",
         className,
       )}
     >
