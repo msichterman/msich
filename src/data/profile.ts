@@ -14,6 +14,8 @@ export const YEXT_URL = "https://www.yext.com";
 
 export const JURGY_URL = "https://jurgy.co";
 
+export const HIRING_URL = "https://job-boards.greenhouse.io/yext/jobs/8360307";
+
 export const FLAMEL_DESCRIPTION =
   "Flamel is the paid media hub for multi-location brands, running localized paid campaigns across Google, Meta, and ChatGPT.";
 

@@ -1,5 +1,6 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import HiringAd from "@/components/HiringAd";
 import { REVALIDATE_SECONDS } from "@/data/profile";
 import type { ReactNode } from "react";
 
@@ -14,6 +15,7 @@ export default function HomeLayout({ children }: { children: ReactNode }) {
         {children}
       </div>
       <Footer />
+      <HiringAd variant="floating" />
     </main>
   );
 }
