@@ -4,14 +4,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Personal portfolio website for Matt Sichterman at msich.dev. Built on the T3 Stack with a Next.js-compatible App Router running on Vinext + Vite 8, React 19, TypeScript, tRPC, Prisma, and Tailwind CSS 4.
+Personal portfolio website for Matt Sichterman at msich.dev. Built on the T3 Stack with a Next.js-compatible App Router running on Vinext + Vite 8, React 19, TypeScript, tRPC, and Tailwind CSS 4.
 
 ## Commands
 
 - `npm run dev` — Start Vinext/Vite dev server
 - `npm run build` — Production build
 - `npm run lint` — ESLint
-- `npx prisma generate` — Regenerate Prisma client (runs automatically on `npm install`)
 - No test runner is configured
 
 ## Architecture
@@ -31,16 +30,13 @@ API routes:
 - `/api/og` — Vercel OG image generation (edge runtime)
 - `/api/search` — Fumadocs search endpoint
 
-### tRPC + Prisma Backend
+### tRPC Backend
 
 tRPC is configured with SuperJSON transformer and React Query integration. The client setup is in `src/utils/trpc.ts` and provider wiring in `src/app/providers.tsx`.
 
 Routers in `src/server/trpc/router/`:
 - **message** — Contact form: sends email via Gmail SMTP (nodemailer)
 - **newsletter** — MailerLite API integration for email subscriptions
-- **metric** — Personal goal/metrics tracking with Prisma
-
-Prisma uses MySQL with `relationMode = "prisma"` (PlanetScale-compatible). Singleton client pattern in `src/server/db/client.ts`.
 
 ### Content (Fumadocs MDX)
 
@@ -67,17 +63,12 @@ Validated via Zod schemas in `src/env/schema.mjs`:
 
 | Variable | Required | Description |
 |---|---|---|
-| `DATABASE_URL` | Yes | MySQL connection string |
 | `NODE_ENV` | Yes | development / test / production |
 | `MAILERLITE_API_KEY` | Yes | Newsletter integration |
 | `GMAIL_APP_PASSWORD` | No | Contact form email sending |
 | `NEXT_PUBLIC_SITE_URL` | Yes | Public site URL |
 
 Set `SKIP_ENV_VALIDATION=true` to bypass validation during builds.
-
-## Prisma Schema
-
-Three models in `prisma/schema.prisma`: **Contact** (form submissions), **Metric** (goal tracking), **Entry** (metric data points with cascade delete from Metric).
 
 ## Licensing Note
 

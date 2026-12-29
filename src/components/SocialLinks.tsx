@@ -2,6 +2,7 @@ import clsx from "clsx";
 import { Github, Instagram, Linkedin, Mail, Twitter } from "lucide-react";
 import { ElementType, ReactNode } from "react";
 import ExternalLink from "./ExternalLink";
+import { EMAIL, SOCIAL } from "@/data/profile";
 
 function SocialLink({
   className,
@@ -30,36 +31,36 @@ function SocialLink({
 export default function SocialLinks() {
   return (
     <ul role="list">
-      <SocialLink href="https://x.com/mattsichterman" icon={Twitter}>
+      <SocialLink href={SOCIAL.x} icon={Twitter}>
         Follow on X
       </SocialLink>
       <SocialLink
-        href="https://www.instagram.com/mattsichterman"
+        href={SOCIAL.instagram}
         icon={Instagram}
         className="mt-4"
       >
         Follow on Instagram
       </SocialLink>
       <SocialLink
-        href="https://github.com/msichterman"
+        href={SOCIAL.github}
         icon={Github}
         className="mt-4"
       >
         Follow on GitHub
       </SocialLink>
       <SocialLink
-        href="https://www.linkedin.com/in/msichterman"
+        href={SOCIAL.linkedin}
         icon={Linkedin}
         className="mt-4"
       >
         Follow on LinkedIn
       </SocialLink>
       <SocialLink
-        href="mailto:msichterman1@gmail.com"
+        href={SOCIAL.email}
         icon={Mail}
         className="mt-8 border-t border-neutral-200 pt-8 dark:border-neutral-700/40"
       >
-        msichterman1@gmail.com
+        {EMAIL}
       </SocialLink>
     </ul>
   );
