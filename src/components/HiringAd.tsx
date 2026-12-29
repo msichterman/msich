@@ -7,7 +7,7 @@ import HiringAdClose from "@/components/HiringAdClose";
  * variant is pinned in the left gutter on wide screens; the hero variant sits
  * beside the home intro on laptop widths, where the gutter is too narrow.
  * Paper stays light in both themes so it reads as a real clipping. The close
- * button hides it for the session via html[data-hiring-dismissed].
+ * button hides it until the next page load via html[data-hiring-dismissed].
  */
 export default function HiringAd({
   variant,
