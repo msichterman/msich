@@ -86,11 +86,15 @@ export default function Home() {
     <>
       <Container className="mt-9 sm:mt-12">
         <div className="mx-auto flex max-w-2xl flex-col items-center text-center">
+          <p className="mb-5 inline-flex items-center gap-1.5 rounded-full border border-neutral-200 px-3 py-1 text-xs font-medium tracking-wide text-neutral-600 dark:border-neutral-700/60 dark:text-neutral-300">
+            <MapPin aria-hidden="true" className="h-3.5 w-3.5" />
+            Cincinnati, OH
+          </p>
           <h1 className="text-4xl font-bold tracking-tight text-balance text-neutral-800 dark:text-neutral-100 sm:text-5xl">
             Engineer, entrepreneur, and former hogmollie.
             <sup>&Dagger;</sup>
           </h1>
-          <p className="mt-6 text-xs text-pretty text-neutral-600 dark:text-neutral-400 sm:text-sm">
+          <p className="mt-6 text-xs text-balance text-neutral-600 dark:text-neutral-400 sm:text-sm">
             I&apos;m a Senior Software Engineer at{" "}
             <ExternalLink href={YEXT_URL} className={linkClass}>
               Yext
@@ -106,18 +110,11 @@ export default function Home() {
             , {JURGY_TAGLINE}, with Baltimore Ravens center Cam Jurgens. A few
             more projects sit below.
           </p>
-          <p className="mt-4 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-xs text-neutral-800 dark:text-neutral-200 sm:text-sm">
-            <span className="inline-flex items-center gap-1">
-              <MapPin aria-hidden="true" className="h-4 w-4" />
-              Cincinnati, OH
-            </span>
-            <span aria-hidden="true">·</span>
-            <span>
-              Hiring engineers for Yext Advertising.{" "}
-              <Link href="/contact" className={linkClass}>
-                Let&apos;s talk
-              </Link>
-            </span>
+          <p className="mt-4 text-xs text-balance text-neutral-800 dark:text-neutral-200 sm:text-sm">
+            Hiring engineers for Yext Advertising.{" "}
+            <Link href="/contact" className={linkClass}>
+              Let&apos;s talk
+            </Link>
           </p>
           <div className="mt-6 flex gap-6">
             <SocialLink
