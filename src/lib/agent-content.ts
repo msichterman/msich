@@ -194,7 +194,7 @@ function homeMarkdown(): string {
 
 > Engineer, entrepreneur, and former hogmollie.
 
-I'm a Senior Software Engineer on [Yext](${YEXT_URL})'s Paid Media team. I was CTO of [Flamel.ai](${FLAMEL_URL}) (acquired by Yext in November 2026). I co-founded [Jurgy](${JURGY_URL}), ${JURGY_TAGLINE}, with Baltimore Ravens center Cam Jurgens. A few more projects sit below.
+I'm a Senior Software Engineer at [Yext](${YEXT_URL}), leading engineering for Advertising. I was CTO of [Flamel.ai](${FLAMEL_URL}) (acquired by Yext in November 2026). I co-founded [Jurgy](${JURGY_URL}), ${JURGY_TAGLINE}, with Baltimore Ravens center Cam Jurgens. A few more projects sit below.
 
 [What the heck is a hogmollie?](${HOGMOLLIE_URL})
 
@@ -233,7 +233,7 @@ My college search was unusual. I was highly recruited to play football by school
 
 [I played 5 seasons for the Cornhuskers](https://youtu.be/pPqnZ709VG0) on the offensive line, and started every game at right guard during my last season in 2021. I had an incredible experience playing in front of the greatest fans in college football. Even more incredible was my academic experience at Nebraska. I earned a bachelor's degree in Software Engineering and a master's degree in Engineering Management, while also balancing football and part-time dev jobs. The support I had to pursue both was incredible, and I am eternally grateful for the opportunities that I had.
 
-Today I'm a Senior Software Engineer on [Yext](${YEXT_URL})'s Paid Media team. I was CTO of [Flamel.ai](${FLAMEL_URL}) (acquired by Yext in November 2026). I'm also co-founder of [Jurgy](${JURGY_URL}), ${JURGY_TAGLINE}, with my college teammate and Baltimore Ravens center Cam Jurgens. In my free time, I enjoy working out, traveling, and finding new rabbit holes to continue my lifelong quest of learning and creating.
+Today I'm a Senior Software Engineer at [Yext](${YEXT_URL}), leading engineering for Advertising. I was CTO of [Flamel.ai](${FLAMEL_URL}) (acquired by Yext in November 2026). I'm also co-founder of [Jurgy](${JURGY_URL}), ${JURGY_TAGLINE}, with my college teammate and Baltimore Ravens center Cam Jurgens. In my free time, I enjoy working out, traveling, and finding new rabbit holes to continue my lifelong quest of learning and creating.
 
 ## Contact
 

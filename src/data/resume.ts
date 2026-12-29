@@ -17,10 +17,10 @@ export const resume: ResumeEntry[] = [
   {
     company: "Yext",
     href: YEXT_URL,
-    description: "Senior Software Engineer on Yext's Paid Media team.",
+    description: "Leading engineering for Advertising.",
     roles: [
       {
-        title: "Senior Software Engineer, Paid Media",
+        title: "Senior Software Engineer",
         start: "Nov 2026",
         end: { label: "Present", dateTime: undefined },
       },

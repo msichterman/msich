@@ -105,11 +105,11 @@ export default function About() {
               that I had.
             </p>
             <p>
-              Today I&apos;m a Senior Software Engineer on{" "}
+              Today I&apos;m a Senior Software Engineer at{" "}
               <ExternalLink href={YEXT_URL} className={linkClass}>
                 Yext
               </ExternalLink>
-              &apos;s Paid Media team. I was CTO of{" "}
+              , leading engineering for Advertising. I was CTO of{" "}
               <ExternalLink href={FLAMEL_URL} className={linkClass}>
                 Flamel.ai
               </ExternalLink>{" "}

@@ -83,11 +83,11 @@ export default function Home() {
             <sup>&Dagger;</sup>
           </h1>
           <p className="mt-6 text-xs text-pretty text-neutral-600 dark:text-neutral-400 sm:text-sm">
-            I&apos;m a Senior Software Engineer on{" "}
+            I&apos;m a Senior Software Engineer at{" "}
             <ExternalLink href={YEXT_URL} className={linkClass}>
               Yext
             </ExternalLink>
-            &apos;s Paid Media team. I was CTO of{" "}
+            , leading engineering for Advertising. I was CTO of{" "}
             <ExternalLink href={FLAMEL_URL} className={linkClass}>
               Flamel.ai
             </ExternalLink>{" "}

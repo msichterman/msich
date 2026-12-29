@@ -17,7 +17,7 @@ export const JURGY_URL = "https://jurgy.co";
 export const FLAMEL_DESCRIPTION =
   "Flamel is the paid media hub for multi-location brands, running localized paid campaigns across Google, Meta, and ChatGPT.";
 
-export const YEXT_ROLE = "Senior Software Engineer, Paid Media";
+export const YEXT_ROLE = "Senior Software Engineer";
 
 export const JURGY_TAGLINE = "Beef Jerky for Champions";
 
@@ -25,10 +25,10 @@ export const HOME_TITLE =
   "Matt Sichterman - Engineer, entrepreneur, and former hogmollie";
 
 export const HOME_DESCRIPTION =
-  "Senior Software Engineer on Yext's Paid Media team. Former CTO of Flamel.ai (acquired by Yext, November 2026). Co-founder of Jurgy, Beef Jerky for Champions, with Baltimore Ravens center Cam Jurgens.";
+  "Senior Software Engineer at Yext, leading engineering for Advertising. Former CTO of Flamel.ai (acquired by Yext, November 2026). Co-founder of Jurgy, Beef Jerky for Champions, with Baltimore Ravens center Cam Jurgens.";
 
 export const CONTACT_DESCRIPTION =
-  "I'm Matt Sichterman. Senior Software Engineer on Yext's Paid Media team, living in Cincinnati, OH. Get in touch.";
+  "I'm Matt Sichterman. Senior Software Engineer at Yext, leading engineering for Advertising. I live in Cincinnati, OH. Get in touch.";
 
 export const ABOUT_TITLE = "About - Matt Sichterman";
 
