@@ -49,6 +49,9 @@ const modeScript = `
   }
 `;
 
+// Hides the hiring ad before first paint if it was closed this session.
+const hiringAdScript = `try{if(sessionStorage.getItem('hiringAdDismissed'))document.documentElement.setAttribute('data-hiring-dismissed','')}catch(e){}`;
+
 export const revalidate = REVALIDATE_SECONDS;
 
 export const metadata: Metadata = {
@@ -142,6 +145,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         />
         <script
           dangerouslySetInnerHTML={{ __html: modeScript }}
+        />
+        <script
+          dangerouslySetInnerHTML={{ __html: hiringAdScript }}
         />
       </head>
       <body className="flex h-full flex-col bg-neutral-50 dark:bg-neutral-950">

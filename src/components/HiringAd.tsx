@@ -1,11 +1,13 @@
 import clsx from "clsx";
 import { HIRING_URL } from "@/data/profile";
+import HiringAdClose from "@/components/HiringAdClose";
 
 /**
  * "Clipped from the newspaper" hiring ad, always on the left. The floating
  * variant is pinned in the left gutter on wide screens; the hero variant sits
  * beside the home intro on laptop widths, where the gutter is too narrow.
- * Paper stays light in both themes so it reads as a real clipping.
+ * Paper stays light in both themes so it reads as a real clipping. The close
+ * button hides it for the session via html[data-hiring-dismissed].
  */
 export default function HiringAd({
   variant,
@@ -18,18 +20,21 @@ export default function HiringAd({
     <aside
       aria-label="Now hiring at Yext Advertising"
       className={clsx(
+        "hiring-ad",
         variant === "floating" &&
-          "fixed top-1/2 left-6 z-30 hidden -translate-y-1/2 min-[1520px]:block",
+          "fixed top-1/2 left-6 z-30 hidden -translate-y-1/2 min-[1520px]:block min-[105rem]:[zoom:1.3] min-[120rem]:[zoom:1.7] min-[137.5rem]:[zoom:2]",
         variant === "hero" &&
           "absolute top-10 left-0 z-10 hidden xl:max-[1520px]:block",
         className,
       )}
     >
+      <div className="relative -rotate-[2.5deg] transition duration-300 ease-out has-[a:hover]:-translate-y-1 has-[a:hover]:rotate-0 motion-reduce:transition-none">
+      <HiringAdClose />
       <a
         href={HIRING_URL}
         target="_blank"
         rel="noopener noreferrer"
-        className="group relative block w-[13.5rem] text-left -rotate-[2.5deg] bg-[#f4f1ea] text-[#161513] shadow-[0_14px_30px_-12px_rgba(0,0,0,0.55)] transition duration-300 ease-out hover:-translate-y-1 hover:rotate-0 hover:shadow-[0_22px_40px_-14px_rgba(0,0,0,0.6)] focus-visible:rotate-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-500 motion-reduce:transition-none"
+        className="group relative block w-[13.5rem] text-left bg-[#f4f1ea] text-[#161513] shadow-[0_14px_30px_-12px_rgba(0,0,0,0.55)] transition duration-300 ease-out hover:shadow-[0_22px_40px_-14px_rgba(0,0,0,0.6)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-500 motion-reduce:transition-none"
       >
         {/* masking tape holding the clipping to the page */}
         <span
@@ -75,6 +80,7 @@ export default function HiringAd({
           </span>
         </span>
       </a>
+      </div>
     </aside>
   );
 }
